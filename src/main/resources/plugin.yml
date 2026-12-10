@@ -1,0 +1,48 @@
+name: CelesteScoreboard
+version: ${project.version}
+main: fr.celeste.scoreboard.CelesteScoreboard
+api-version: '1.21'
+author: CelesteSMP
+description: Celeste SMP - scoreboard, tab, grades, moderation, anti-cheat, PvP et evenements
+commands:
+  spawn: {description: Aller au spawn}
+  setspawn: {description: Definir le spawn}
+  home: {description: Aller a un home}
+  sethome: {description: Definir un home}
+  delhome: {description: Supprimer un home}
+  homes: {description: Liste de tes homes}
+  back: {description: Retourner a la derniere position}
+  tpa: {description: Demander a se teleporter}
+  tpaccept: {description: Accepter une demande de teleportation}
+  tpdeny: {description: Refuser une demande de teleportation}
+  warp: {description: Aller a un warp}
+  warps: {description: Liste des warps}
+  setwarp: {description: Creer un warp}
+  delwarp: {description: Supprimer un warp}
+  rtp: {description: Teleportation aleatoire}
+  msg: {description: Message prive, aliases: [tell, w, whisper]}
+  r: {description: Repondre, aliases: [reply]}
+  heal: {description: Soigner}
+  feed: {description: Nourrir}
+  gm: {description: Changer de mode de jeu}
+  speed: {description: Changer la vitesse}
+  vanish: {description: Devenir invisible, aliases: [v]}
+  broadcast: {description: Annonce, aliases: [bc]}
+  ping: {description: Voir ton ping}
+  playtime: {description: Temps de jeu, aliases: [pt]}
+  rules: {description: Regles du serveur}
+  discord: {description: Lien du Discord}
+  workbench: {description: Etabli portable, aliases: [wb]}
+  enderchest: {description: Ender chest portable, aliases: [ec]}
+  hat: {description: Mettre l'objet en main sur la tete}
+  mettre: {description: Donner un grade, aliases: [setrole]}
+  role: {description: Voir un grade}
+  rolesreload: {description: Recharger roles.yml}
+  modreload: {description: Recharger la configuration}
+  etoiles: {description: Voir tes etoiles, aliases: [stars, bal, balance]}
+  pay: {description: Donner des etoiles}
+  top: {description: Classements}
+  bounty: {description: Primes sur les joueurs}
+  meteor: {description: Etoile filante en cours}
+  team: {description: Systeme de teams, aliases: [equipe]}
+  tc: {description: Chat de team}
