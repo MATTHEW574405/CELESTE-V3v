@@ -1,0 +1,17 @@
+# Celeste SMP - configuration generale (redemarre ou /modreload apres modification)
+server-ip: "play.celestesmp.net"
+
+# Teleportations
+teleport-delay: 3        # secondes d'attente (le staff est instantane)
+max-homes: 3             # +2 pour les VIP
+rtp-radius: 3000
+
+# Teams
+team-max-members: 8
+
+
+rules:
+  - "Pas de triche ni de mods interdits."
+  - "Respect de tous les joueurs."
+  - "Pas de spam ni de publicite."
+  - "Le PvP est autorise, pas le grief."
