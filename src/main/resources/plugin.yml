@@ -1,0 +1,22 @@
+name: CelesteScoreboard
+version: ${project.version}
+main: fr.celeste.scoreboard.CelesteScoreboard
+api-version: '1.21'
+authors: [Celeste]
+description: Celeste SMP - team, grades, scoreboard, tab, moderation, mort et Revive Totem
+
+commands:
+  team:
+    description: Ouvre le menu de ta team
+    aliases: [equipe]
+  staff:
+    description: Menu staff (moderation et administration)
+  unbandeath:
+    description: Debannir un joueur mort
+    usage: /unbandeath <joueur>
+  discord:
+    description: Lien du Discord (cliquable et copiable)
+  stats:
+    description: Tes statistiques (menu)
+    aliases: [stat]
+    usage: /stats [joueur]
