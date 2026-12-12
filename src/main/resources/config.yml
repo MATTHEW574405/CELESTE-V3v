@@ -1,0 +1,10 @@
+# Celeste SMP
+discord: "discord.gg/P7R2bSMwzW"
+team-max-members: 8
+# Duree du ban quand on meurt (en heures) : 72 = 3 jours
+death-ban-hours: 72
+# true = les OP / admins ne sont pas bannis a leur mort (false = tout le monde est banni)
+death-ban-exempt-staff: false
+
+# Canaux de mods en plus a interdire (mini-maps...). Prefixes, en minuscules.
+blocked-channels: []
